@@ -1,0 +1,19 @@
+# 公开仓库收录工具与说明。本机项目、记录、配置和游戏资产留在本地。
+/工程/
+/工程记录/
+/.codex/
+/AGENTS.md
+/开发环境.md
+/备份/
+/临时/
+/成品/
+/Dev/
+
+# 本机配置与缓存
+.env
+.env.local
+.venv/
+__pycache__/
+*.pyc
+Thumbs.db
+Desktop.ini
